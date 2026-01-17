@@ -1,0 +1,106 @@
+<div class="resume modern modern-03">
+
+  <!-- HEADER BAR -->
+  <header class="topbar">
+    <div>
+      <h1 id="name">Your Name</h1>
+      <p id="title">Job Title</p>
+    </div>
+    <p id="email">email@example.com</p>
+  </header>
+
+  <!-- GRID -->
+  <div class="grid">
+
+    <section class="panel wide">
+      <h2>Experience</h2>
+      <p id="experience">
+        Describe your professional experience here. Focus on impact,
+        achievements, and responsibilities.
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>Education</h2>
+      <p id="education">
+        Add your education details here.
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>Skills</h2>
+      <p id="skills">
+        Skill one<br>
+        Skill two<br>
+        Skill three<br>
+        Skill four
+      </p>
+    </section>
+
+  </div>
+
+</div>
+
+<style>
+  .modern-03 {
+    font-family: Inter, sans-serif;
+    max-width: 1000px;
+    margin: auto;
+    background: #f3f4f6;
+    padding: 24px;
+  }
+
+  .modern-03 .topbar {
+    background: #111827;
+    color: #ffffff;
+    padding: 24px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 14px;
+    margin-bottom: 24px;
+  }
+
+  .modern-03 h1 {
+    margin: 0;
+    font-size: 28px;
+  }
+
+  .modern-03 .topbar p {
+    margin: 4px 0 0;
+    font-size: 14px;
+    opacity: 0.85;
+  }
+
+  .modern-03 .grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+  }
+
+  .modern-03 .panel {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 20px 24px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  }
+
+  .modern-03 .panel.wide {
+    grid-column: span 2;
+  }
+
+  .modern-03 h2 {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    color: #2563eb;
+  }
+
+  .modern-03 p {
+    font-size: 14.5px;
+    line-height: 1.7;
+    color: #374151;
+    margin: 0;
+  }
+</style>

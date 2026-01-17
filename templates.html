@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Select a template</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/templates.css" />
+</head>
+
+<body>
+
+  <!-- TOP BAR -->
+  <header class="topbar">
+    <div class="logo">ResumeBuilder</div>
+    <button class="login-btn">Sign in</button>
+  </header>
+
+  <!-- PAGE HEADER -->
+  <section class="page-head">
+    <h1>Select a template</h1>
+    <p>Choose a resume design to start editing</p>
+  </section>
+
+  <!-- ========== MINIMAL ========== -->
+  <section class="template-category">
+    <h2>Minimal</h2>
+    <div class="templates-grid">
+
+      <div class="template-card" onclick="selectTemplate('minimal-01')">
+        <img src="assets/templates/minimal/minimal-01.png" alt="Minimal 01" />
+        <h3>Minimal 01</h3>
+      </div>
+
+      <div class="template-card" onclick="selectTemplate('minimal-02')">
+        <img src="assets/templates/minimal/minimal-02.png" alt="Minimal 02" />
+        <h3>Minimal 02</h3>
+      </div>
+
+      <div class="template-card" onclick="selectTemplate('minimal-03')">
+        <img src="assets/templates/minimal/minimal-03.png" alt="Minimal 03" />
+        <h3>Minimal 03</h3>
+      </div>
+
+      <div class="template-card" onclick="selectTemplate('minimal-04')">
+        <img src="assets/templates/minimal/minimal-04.png" alt="Minimal 04" />
+        <h3>Minimal 04</h3>
+      </div>
+
+      <div class="template-card" onclick="selectTemplate('minimal-05')">
+        <img src="assets/templates/minimal/minimal-05.png" alt="Minimal 05" />
+        <h3>Minimal 05</h3>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== MODERN ========== -->
+  <section class="template-category">
+    <h2>Modern</h2>
+    <div class="templates-grid">
+
+      <div class="template-card" onclick="selectTemplate('modern-01')">
+        <img src="assets/templates/modern/modern-01.png" alt="Modern 01" />
+        <h3>Modern 01</h3>
+      </div>
+
+      <div class="template-card" onclick="selectTemplate('modern-02')">
+        <img src="assets/templates/modern/modern-02.png" alt="Modern 02" />
+        <h3>Modern 02</h3>
+      </div>
+
+      <div class="template-card" onclick="selectTemplate('modern-03')">
+        <img src="assets/templates/modern/modern-03.png" alt="Modern 03" />
+        <h3>Modern 03</h3>
+      </div>
+
+      <div class="template-card" onclick="selectTemplate('modern-04')">
+        <img src="assets/templates/modern/modern-04.png" alt="Modern 04" />
+        <h3>Modern 04</h3>
+      </div>
+
+      <div class="template-card" onclick="selectTemplate('modern-05')">
+        <img src="assets/templates/modern/modern-05.png" alt="Modern 05" />
+        <h3>Modern 05</h3>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== CREATIVE ========== -->
+  <section class="template-category">
+    <h2>Creative</h2>
+    <div class="templates-grid">
+
+      <div class="template-card" onclick="selectTemplate('creative-01')">
+        <img src="assets/templates/creative/creative-01.png" alt="Creative 01" />
+        <h3>Creative 01</h3>
+      </div>
+
+      <div class="template-card" onclick="selectTemplate('creative-02')">
+        <img src="assets/templates/creative/creative-02.png" alt="Creative 02" />
+        <h3>Creative 02</h3>
+      </div>
+
+      <div class="template-card" onclick="selectTemplate('creative-03')">
+        <img src="assets/templates/creative/creative-03.png" alt="Creative 03" />
+        <h3>Creative 03</h3>
+      </div>
+
+      <div class="template-card" onclick="selectTemplate('creative-04')">
+        <img src="assets/templates/creative/creative-04.png" alt="Creative 04" />
+        <h3>Creative 04</h3>
+      </div>
+
+      <div class="template-card" onclick="selectTemplate('creative-05')">
+        <img src="assets/templates/creative/creative-05.png" alt="Creative 05" />
+        <h3>Creative 05</h3>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- JS -->
+  <script>
+    function selectTemplate(templateName) {
+      localStorage.setItem("selectedTemplate", templateName);
+      window.location.href = "editor.html";
+    }
+  </script>
+
+</body>
+</html>
