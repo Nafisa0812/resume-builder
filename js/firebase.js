@@ -1,9 +1,9 @@
-// Firebase SDKs (CDN version)
+// Firebase SDKs (CDN)
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
 import { getAuth } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js";
 import { getFirestore } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js";
 
-// Your Firebase configuration
+// Firebase configuration
 const firebaseConfig = {
   apiKey: "AIzaSyBwN7NR7tpBY_43bWlJ18GSWybUynpKXVk",
   authDomain: "resume-builder-70556.firebaseapp.com",
@@ -16,6 +16,6 @@ const firebaseConfig = {
 // Initialize Firebase
 const app = initializeApp(firebaseConfig);
 
-// Export Firebase services
+// Export services
 export const auth = getAuth(app);
 export const db = getFirestore(app);

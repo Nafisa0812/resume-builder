@@ -1,28 +1,202 @@
 <div class="resume modern-05">
 
-  <div class="header">
-    <h1 id="name">Your Name</h1>
-    <p id="title">Job Title</p>
-    <p id="email">email@example.com</p>
-  </div>
+  <!-- HERO -->
+  <section class="mo5-hero">
+    <h1 contenteditable="true">Your Name</h1>
+    <p class="mo5-role" contenteditable="true">Job Title</p>
+    <p class="mo5-contact" contenteditable="true">
+      email@example.com · +91 98765 43210 · City, Country
+    </p>
+  </section>
 
-  <div class="sections">
-
-    <div class="card">
-      <h2>Experience</h2>
-      <p id="experience">Your experience will appear here.</p>
+  <!-- METRICS -->
+  <section class="mo5-metrics">
+    <div>
+      <strong contenteditable="true">35%</strong>
+      <span contenteditable="true">Efficiency Increase</span>
     </div>
-
-    <div class="card">
-      <h2>Education</h2>
-      <p id="education">Your education will appear here.</p>
+    <div>
+      <strong contenteditable="true">12+</strong>
+      <span contenteditable="true">Projects Delivered</span>
     </div>
+    <div>
+      <strong contenteditable="true">5</strong>
+      <span contenteditable="true">Teams Led</span>
+    </div>
+  </section>
 
-    <div class="card">
+  <!-- EXPERIENCE -->
+  <section class="mo5-section">
+    <h2>Experience</h2>
+
+    <div class="repeat-section" data-repeat-section>
+
+      <!-- ROLE -->
+      <div class="section-item mo5-role-item" data-section-item>
+
+        <div class="mo5-role-head">
+          <strong contenteditable="true">Job Title — Company</strong>
+          <span contenteditable="true">2022 – Present</span>
+        </div>
+
+        <!-- BULLETS -->
+        <div class="repeat-group" data-repeat>
+          <div class="repeat-item" data-item>
+            <p contenteditable="true">
+              Led high-impact initiatives and delivered measurable results.
+            </p>
+          </div>
+
+          <button class="add-btn" data-add="item" type="button">+</button>
+        </div>
+
+      </div>
+
+      <button class="add-btn section-btn" data-add="section" type="button">
+        + Add Role
+      </button>
+
+    </div>
+  </section>
+
+  <!-- SKILLS + EDUCATION -->
+  <section class="mo5-grid">
+
+    <!-- SKILLS -->
+    <section>
       <h2>Skills</h2>
-      <p id="skills">Your skills will appear here.</p>
-    </div>
 
-  </div>
+      <div class="repeat-group" data-repeat>
+        <div class="repeat-item" data-item>
+          <p contenteditable="true">Leadership</p>
+        </div>
+
+        <button class="add-btn" data-add="item" type="button">+</button>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section>
+      <h2>Education</h2>
+
+      <div class="repeat-group" data-repeat>
+        <div class="repeat-item" data-item>
+          <p contenteditable="true">Degree — University (Year)</p>
+        </div>
+
+        <button class="add-btn" data-add="item" type="button">+</button>
+      </div>
+    </section>
+
+  </section>
 
 </div>
+
+<style>
+/* =========================
+   MODERN 05 – PREMIUM
+========================= */
+
+.resume.modern-05 {
+  --accent: #c7a44a;
+  --light: #faf7f1;
+
+  font-family: Inter, system-ui, sans-serif;
+  max-width: 1000px;
+  margin: auto;
+  background: #ffffff;
+  color: #0f172a;
+  line-height: 1.7;
+}
+
+/* Hero */
+.mo5-hero {
+  padding: 96px 64px;
+  text-align: center;
+  background: linear-gradient(180deg, var(--light), #ffffff);
+}
+
+.mo5-hero h1 {
+  font-size: 46px;
+  margin: 0;
+}
+
+.mo5-role {
+  font-size: 18px;
+  color: #475569;
+  margin: 10px 0;
+}
+
+.mo5-contact {
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* Metrics */
+.mo5-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 48px 64px;
+  background: var(--light);
+  text-align: center;
+}
+
+.mo5-metrics strong {
+  font-size: 36px;
+  color: var(--accent);
+  display: block;
+}
+
+/* Sections */
+.mo5-section {
+  padding: 64px;
+}
+
+.mo5-section h2,
+.mo5-grid h2 {
+  font-size: 13px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 16px;
+}
+
+/* Role */
+.mo5-role-item {
+  margin-bottom: 32px;
+}
+
+.mo5-role-head {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.mo5-role-head span {
+  font-size: 13px;
+  color: #64748b;
+}
+
+/* Grid */
+.mo5-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  padding: 64px;
+  background: var(--light);
+}
+
+/* Bullets */
+.repeat-item p {
+  position: relative;
+  padding-left: 18px;
+  margin: 0;
+}
+
+.repeat-item p::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
+</style>

@@ -2,133 +2,142 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Select a template</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <!-- CSS -->
+  <title>Select Resume Template</title>
   <link rel="stylesheet" href="css/templates.css" />
+
+  <style>
+    .template-card {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 14px;
+      cursor: pointer;
+      border: 1px solid #e5e7eb;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .template-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 32px rgba(0,0,0,0.12);
+    }
+
+    .template-card img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover; /* 👈 makes it look clean */
+      border-radius: 12px;
+      border: 1px solid #e5e7eb;
+      background: #f8fafc;
+    }
+
+    .template-card span {
+      text-align: center;
+      font-size: 14px;
+      font-weight: 600;
+      color: #374151;
+    }
+  </style>
 </head>
 
 <body>
 
-  <!-- TOP BAR -->
-  <header class="topbar">
-    <div class="logo">ResumeBuilder</div>
-    <button class="login-btn">Sign in</button>
-  </header>
+<header class="templates-header">
+  <h1>Select a Resume Template</h1>
+</header>
 
-  <!-- PAGE HEADER -->
-  <section class="page-head">
-    <h1>Select a template</h1>
-    <p>Choose a resume design to start editing</p>
-  </section>
+<main class="templates-grid">
 
-  <!-- ========== MINIMAL ========== -->
-  <section class="template-category">
-    <h2>Minimal</h2>
-    <div class="templates-grid">
+  <!-- ===== MINIMAL ===== -->
+  <div class="template-card" data-path="templates/minimal/minimal-01.html">
+    <img src="assets/previews/minimal-01.png" alt="Minimal Resume">
+    <span>Minimal</span>
+  </div>
 
-      <div class="template-card" onclick="selectTemplate('minimal-01')">
-        <img src="assets/templates/minimal/minimal-01.png" alt="Minimal 01" />
-        <h3>Minimal 01</h3>
-      </div>
+  <div class="template-card" data-path="templates/minimal/minimal-02.html">
+    <img src="assets/previews/minimal-02.png" alt="Minimal Resume">
+    <span>Minimal</span>
+  </div>
 
-      <div class="template-card" onclick="selectTemplate('minimal-02')">
-        <img src="assets/templates/minimal/minimal-02.png" alt="Minimal 02" />
-        <h3>Minimal 02</h3>
-      </div>
+  <div class="template-card" data-path="templates/minimal/minimal-03.html">
+    <img src="assets/previews/minimal-03.png" alt="Minimal Resume">
+    <span>Minimal</span>
+  </div>
 
-      <div class="template-card" onclick="selectTemplate('minimal-03')">
-        <img src="assets/templates/minimal/minimal-03.png" alt="Minimal 03" />
-        <h3>Minimal 03</h3>
-      </div>
+  <div class="template-card" data-path="templates/minimal/minimal-04.html">
+    <img src="assets/previews/minimal-04.png" alt="Minimal Resume">
+    <span>Minimal</span>
+  </div>
 
-      <div class="template-card" onclick="selectTemplate('minimal-04')">
-        <img src="assets/templates/minimal/minimal-04.png" alt="Minimal 04" />
-        <h3>Minimal 04</h3>
-      </div>
+  <div class="template-card" data-path="templates/minimal/minimal-05.html">
+    <img src="assets/previews/minimal-05.png" alt="Minimal Resume">
+    <span>Minimal</span>
+  </div>
 
-      <div class="template-card" onclick="selectTemplate('minimal-05')">
-        <img src="assets/templates/minimal/minimal-05.png" alt="Minimal 05" />
-        <h3>Minimal 05</h3>
-      </div>
+  <!-- ===== MODERN ===== -->
+  <div class="template-card" data-path="templates/modern/modern-01.html">
+    <img src="assets/previews/modern-01.png" alt="Modern Resume">
+    <span>Modern</span>
+  </div>
 
-    </div>
-  </section>
+  <div class="template-card" data-path="templates/modern/modern-02.html">
+    <img src="assets/previews/modern-02.png" alt="Modern Resume">
+    <span>Modern</span>
+  </div>
 
-  <!-- ========== MODERN ========== -->
-  <section class="template-category">
-    <h2>Modern</h2>
-    <div class="templates-grid">
+  <div class="template-card" data-path="templates/modern/modern-03.html">
+    <img src="assets/previews/modern-03.png" alt="Modern Resume">
+    <span>Modern</span>
+  </div>
 
-      <div class="template-card" onclick="selectTemplate('modern-01')">
-        <img src="assets/templates/modern/modern-01.png" alt="Modern 01" />
-        <h3>Modern 01</h3>
-      </div>
+  <div class="template-card" data-path="templates/modern/modern-04.html">
+    <img src="assets/previews/modern-04.png" alt="Modern Resume">
+    <span>Modern</span>
+  </div>
 
-      <div class="template-card" onclick="selectTemplate('modern-02')">
-        <img src="assets/templates/modern/modern-02.png" alt="Modern 02" />
-        <h3>Modern 02</h3>
-      </div>
+  <div class="template-card" data-path="templates/modern/modern-05.html">
+    <img src="assets/previews/modern-05.png" alt="Modern Resume">
+    <span>Modern</span>
+  </div>
 
-      <div class="template-card" onclick="selectTemplate('modern-03')">
-        <img src="assets/templates/modern/modern-03.png" alt="Modern 03" />
-        <h3>Modern 03</h3>
-      </div>
+  <!-- ===== CREATIVE ===== -->
+  <div class="template-card" data-path="templates/creative/creative-01.html">
+    <img src="assets/previews/creative-01.png" alt="Creative Resume">
+    <span>Creative</span>
+  </div>
 
-      <div class="template-card" onclick="selectTemplate('modern-04')">
-        <img src="assets/templates/modern/modern-04.png" alt="Modern 04" />
-        <h3>Modern 04</h3>
-      </div>
+  <div class="template-card" data-path="templates/creative/creative-02.html">
+    <img src="assets/previews/creative-02.png" alt="Creative Resume">
+    <span>Creative</span>
+  </div>
 
-      <div class="template-card" onclick="selectTemplate('modern-05')">
-        <img src="assets/templates/modern/modern-05.png" alt="Modern 05" />
-        <h3>Modern 05</h3>
-      </div>
+  <div class="template-card" data-path="templates/creative/creative-03.html">
+    <img src="assets/previews/creative-03.png" alt="Creative Resume">
+    <span>Creative</span>
+  </div>
 
-    </div>
-  </section>
+  <div class="template-card" data-path="templates/creative/creative-04.html">
+    <img src="assets/previews/creative-04.png" alt="Creative Resume">
+    <span>Creative</span>
+  </div>
 
-  <!-- ========== CREATIVE ========== -->
-  <section class="template-category">
-    <h2>Creative</h2>
-    <div class="templates-grid">
+  <div class="template-card" data-path="templates/creative/creative-05.html">
+    <img src="assets/previews/creative-05.png" alt="Creative Resume">
+    <span>Creative</span>
+  </div>
 
-      <div class="template-card" onclick="selectTemplate('creative-01')">
-        <img src="assets/templates/creative/creative-01.png" alt="Creative 01" />
-        <h3>Creative 01</h3>
-      </div>
+</main>
 
-      <div class="template-card" onclick="selectTemplate('creative-02')">
-        <img src="assets/templates/creative/creative-02.png" alt="Creative 02" />
-        <h3>Creative 02</h3>
-      </div>
+<script>
+  document.addEventListener("click", (e) => {
+    const card = e.target.closest(".template-card");
+    if (!card) return;
 
-      <div class="template-card" onclick="selectTemplate('creative-03')">
-        <img src="assets/templates/creative/creative-03.png" alt="Creative 03" />
-        <h3>Creative 03</h3>
-      </div>
-
-      <div class="template-card" onclick="selectTemplate('creative-04')">
-        <img src="assets/templates/creative/creative-04.png" alt="Creative 04" />
-        <h3>Creative 04</h3>
-      </div>
-
-      <div class="template-card" onclick="selectTemplate('creative-05')">
-        <img src="assets/templates/creative/creative-05.png" alt="Creative 05" />
-        <h3>Creative 05</h3>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- JS -->
-  <script>
-    function selectTemplate(templateName) {
-      localStorage.setItem("selectedTemplate", templateName);
-      window.location.href = "editor.html";
-    }
-  </script>
+    localStorage.setItem("selectedTemplate", card.dataset.path);
+    window.location.href = "editor.html";
+  });
+</script>
 
 </body>
 </html>

@@ -1,36 +1,74 @@
-<div class="resume minimal">
+<div class="resume minimal-01">
 
-  <header class="resume-header">
-    <h1 id="name">ESTELLE DARCY</h1>
-    <p id="title">SOCIAL MEDIA MANAGER</p>
-    <p id="email">hello@email.com</p>
+  <header class="m01-header">
+    <!-- NAME -->
+    <h1 contenteditable="true" data-key="name">Your Name</h1>
+
+    <!-- TITLE -->
+    <p class="m01-title" contenteditable="true" data-key="title">
+      Job Title
+    </p>
+
+    <!-- CONTACT -->
+    <p class="m01-contact" contenteditable="true" data-key="contact">
+      email@example.com · +91 98765 43210 · City, Country
+    </p>
   </header>
 
-  <section class="resume-section">
-    <h2>Profile</h2>
-    <p id="experience">
-      I am an experienced social media manager seeking a full-time position
-      in social media and marketing communications.
-    </p>
+  <section class="m01-section">
+    <h2>Experience</h2>
+
+    <div class="repeat-section" data-repeat-section>
+
+      <div class="section-item" data-section-item>
+        <!-- EXPERIENCE ROLE -->
+        <p contenteditable="true" data-key="experience">
+          <strong>Job Title — Company</strong>
+        </p>
+
+        <div class="repeat-group" data-repeat>
+          <div class="repeat-item" data-item>
+            <p contenteditable="true">
+              Led initiatives that improved performance
+            </p>
+          </div>
+
+          <button class="add-btn" data-add="item" type="button">+</button>
+        </div>
+      </div>
+
+      <button class="add-btn section-btn" data-add="section" type="button">
+        + Add Role
+      </button>
+
+    </div>
   </section>
 
-  <section class="resume-section two-col">
-    <div>
-      <h2>Skills</h2>
-      <ul id="skills">
-        <li>Social media management</li>
-        <li>Analytics & reporting</li>
-        <li>Content creation</li>
-        <li>Brand strategy</li>
-      </ul>
-    </div>
+  <section class="m01-section">
+    <h2>Education</h2>
 
-    <div>
-      <h2>Education</h2>
-      <p id="education">
-        Bachelor of Arts in Communication<br>
-        University of Dundee (2019 – 2022)
-      </p>
+    <div class="repeat-group" data-repeat>
+      <div class="repeat-item" data-item>
+        <p contenteditable="true" data-key="education">
+          Degree — University (Year)
+        </p>
+      </div>
+
+      <button class="add-btn" data-add="item" type="button">+</button>
+    </div>
+  </section>
+
+  <section class="m01-section">
+    <h2>Skills</h2>
+
+    <div class="repeat-group" data-repeat>
+      <div class="repeat-item" data-item>
+        <p contenteditable="true" data-key="skills">
+          JavaScript
+        </p>
+      </div>
+
+      <button class="add-btn" data-add="item" type="button">+</button>
     </div>
   </section>
 

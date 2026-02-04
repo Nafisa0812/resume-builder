@@ -1,113 +1,201 @@
-<div class="resume creative creative-02">
+<div class="resume creative-02">
 
-  <!-- MAIN CONTENT -->
-  <main class="content">
-    <h1 id="name">Your Name</h1>
-    <p id="title" class="role">Creative Role</p>
+  <!-- HERO -->
+  <header class="c02-hero">
+    <div class="c02-hero-left">
+      <h1 contenteditable="true">Your Name</h1>
+      <p contenteditable="true">Creative Lead · Product Designer</p>
+    </div>
 
-    <section>
-      <h2>Experience</h2>
-      <p id="experience">
-        Share your creative experience here. Highlight projects, campaigns,
-        collaborations, or brands you’ve worked with.
+    <div class="c02-hero-right">
+      <span contenteditable="true">email@example.com</span>
+      <span contenteditable="true">+91 98765 43210</span>
+      <span contenteditable="true">City, Country</span>
+    </div>
+  </header>
+
+  <!-- BODY -->
+  <div class="c02-body">
+
+    <!-- PROFILE STRIP -->
+    <section class="c02-profile">
+      <p contenteditable="true">
+        Creative professional with a focus on clarity, systems thinking,
+        and building expressive yet usable digital experiences.
       </p>
     </section>
 
-    <section>
-      <h2>Education</h2>
-      <p id="education">
-        Add your education details here.
-      </p>
-    </section>
+    <!-- MAIN GRID -->
+    <div class="c02-grid">
 
-  </main>
+      <!-- LEFT -->
+      <aside class="c02-left">
 
-  <!-- SIDE STRIP -->
-  <aside class="accent">
-    <div class="block">
-      <h3>Contact</h3>
-      <p id="email">email@example.com</p>
+        <section>
+          <h2>Skills</h2>
+
+          <div class="repeat-group" data-repeat>
+            <div class="repeat-item" data-item>
+              <p contenteditable="true">Design Systems</p>
+            </div>
+            <button class="add-btn" data-add="item">+</button>
+          </div>
+        </section>
+
+        <section>
+          <h2>Education</h2>
+
+          <div class="repeat-group" data-repeat>
+            <div class="repeat-item" data-item>
+              <p contenteditable="true">Degree — University</p>
+            </div>
+            <button class="add-btn" data-add="item">+</button>
+          </div>
+        </section>
+
+      </aside>
+
+      <!-- RIGHT -->
+      <main class="c02-right">
+
+        <section>
+          <h2>Experience</h2>
+
+          <div class="repeat-section" data-repeat-section>
+
+            <div class="section-item c02-role" data-section-item>
+              <div class="c02-role-head">
+                <strong contenteditable="true">Role — Company</strong>
+                <span contenteditable="true">2021 – Present</span>
+              </div>
+
+              <div class="repeat-group" data-repeat>
+                <div class="repeat-item" data-item>
+                  <p contenteditable="true">
+                    Led cross-functional initiatives and designed scalable
+                    systems used across multiple products.
+                  </p>
+                </div>
+                <button class="add-btn" data-add="item">+</button>
+              </div>
+            </div>
+
+            <button class="add-btn section-btn" data-add="section">
+              + Add Role
+            </button>
+
+          </div>
+        </section>
+
+      </main>
+
     </div>
 
-    <div class="block">
-      <h3>Skills</h3>
-      <p id="skills">
-        Branding<br>
-        UI / UX<br>
-        Illustration<br>
-        Visual Design
-      </p>
-    </div>
-  </aside>
+  </div>
 
 </div>
 
 <style>
-  .creative-02 {
-    display: grid;
-    grid-template-columns: 1fr 260px;
-    max-width: 980px;
-    margin: auto;
-    font-family: Inter, sans-serif;
-    background: #ffffff;
-    color: #111827;
-  }
+/* =========================
+   CREATIVE 02 – DARK CANVAS
+========================= */
 
-  /* MAIN CONTENT */
-  .creative-02 .content {
-    padding: 56px;
-  }
+.resume.creative-02 {
+  font-family: Inter, system-ui, sans-serif;
+  max-width: 1200px;
+  margin: auto;
+  background: #0f172a;
+  color: #e5e7eb;
+}
 
-  .creative-02 h1 {
-    font-size: 46px;
-    margin-bottom: 6px;
-  }
+/* HERO */
+.c02-hero {
+  display: flex;
+  justify-content: space-between;
+  padding: 56px 64px;
+  background: linear-gradient(135deg, #020617, #0f172a);
+  border-bottom: 1px solid #1e293b;
+}
 
-  .creative-02 .role {
-    font-size: 18px;
-    margin-bottom: 40px;
-    color: #7c3aed;
-    font-weight: 500;
-  }
+.c02-hero h1 {
+  font-size: 52px;
+  margin: 0;
+  color: #f8fafc;
+}
 
-  .creative-02 section {
-    margin-bottom: 36px;
-  }
+.c02-hero-left p {
+  color: #c7d2fe;
+}
 
-  .creative-02 section h2 {
-    font-size: 15px;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    margin-bottom: 10px;
-  }
+.c02-hero-right span {
+  display: block;
+  font-size: 14px;
+  color: #94a3b8;
+  text-align: right;
+}
 
-  .creative-02 section p {
-    font-size: 15px;
-    line-height: 1.8;
-    color: #374151;
-  }
+/* BODY */
+.c02-body {
+  padding: 64px;
+}
 
-  /* ACCENT STRIP */
-  .creative-02 .accent {
-    background: #7c3aed;
-    color: #ffffff;
-    padding: 48px 28px;
-    display: flex;
-    flex-direction: column;
-    gap: 40px;
-  }
+/* PROFILE */
+.c02-profile {
+  max-width: 720px;
+  margin-bottom: 72px;
+  font-size: 18px;
+  color: #cbd5f5;
+}
 
-  .creative-02 .block h3 {
-    font-size: 13px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    margin-bottom: 10px;
-    opacity: 0.9;
-  }
+/* GRID */
+.c02-grid {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 72px;
+}
 
-  .creative-02 .block p {
-    font-size: 14px;
-    line-height: 1.6;
-    opacity: 0.95;
-  }
+/* SECTIONS */
+section {
+  margin-bottom: 56px;
+}
+
+h2 {
+  font-size: 12px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  color: #7dd3fc;
+}
+
+/* ROLE */
+.c02-role {
+  padding-left: 24px;
+  border-left: 3px solid #38bdf8;
+  margin-bottom: 40px;
+}
+
+.c02-role-head {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.c02-role-head span {
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+/* BULLETS */
+.repeat-item p {
+  position: relative;
+  padding-left: 18px;
+  margin: 0;
+}
+
+.repeat-item p::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #38bdf8;
+}
 </style>

@@ -1,108 +1,208 @@
-<div class="resume creative creative-05">
+<div class="resume creative-05">
 
-  <!-- HEADER -->
-  <header class="hero">
-    <div class="hero-content">
-      <h1 id="name">Your Name</h1>
-      <p id="title">Creative Professional</p>
-      <p id="email">email@example.com</p>
-    </div>
-  </header>
+  <!-- BACKGROUND LAYER -->
+  <div class="c05-bg-layer"></div>
 
-  <!-- CONTENT -->
-  <main class="content">
+  <!-- CONTENT LAYER -->
+  <div class="c05-content">
 
-    <section class="card">
+    <!-- HEADER -->
+    <header class="c05-header">
+      <h1 contenteditable="true">Your Name</h1>
+      <p class="c05-role" contenteditable="true">
+        Creative Director · Designer · Strategist
+      </p>
+
+      <div class="c05-meta">
+        <span contenteditable="true">email@example.com</span>
+        <span contenteditable="true">+91 98765 43210</span>
+        <span contenteditable="true">City, Country</span>
+      </div>
+    </header>
+
+    <!-- PROFILE -->
+    <section class="c05-section profile">
+      <h2>Profile</h2>
+      <p contenteditable="true">
+        I design ideas into systems — combining strategy, visual language,
+        and execution to create work that is both meaningful and memorable.
+      </p>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="c05-section">
       <h2>Experience</h2>
-      <p id="experience">
-        Share your professional journey here. Focus on storytelling,
-        creativity, and the impact of your work.
-      </p>
+
+      <div class="repeat-section" data-repeat-section>
+
+        <div class="section-item c05-role-item" data-section-item>
+          <div class="c05-role-head">
+            <strong contenteditable="true">Role — Company</strong>
+            <span contenteditable="true">2021 – Present</span>
+          </div>
+
+          <div class="repeat-group" data-repeat>
+            <div class="repeat-item" data-item>
+              <p contenteditable="true">
+                Led concept development, creative direction,
+                and delivery across multidisciplinary teams.
+              </p>
+            </div>
+
+            <button class="add-btn" data-add="item">+</button>
+          </div>
+        </div>
+
+        <button class="add-btn section-btn" data-add="section">
+          + Add Role
+        </button>
+
+      </div>
     </section>
 
-    <section class="card">
-      <h2>Education</h2>
-      <p id="education">
-        Add your education details here.
-      </p>
-    </section>
+    <!-- LOWER SPLIT -->
+    <div class="c05-split">
 
-    <section class="card highlight">
-      <h2>Skills</h2>
-      <p id="skills">
-        Branding · UI/UX · Visual Design · Motion · Creative Direction
-      </p>
-    </section>
+      <!-- SKILLS -->
+      <section class="c05-section compact">
+        <h2>Skills</h2>
 
-  </main>
+        <div class="repeat-group" data-repeat>
+          <div class="repeat-item" data-item>
+            <p contenteditable="true">Creative Direction</p>
+          </div>
+
+          <button class="add-btn" data-add="item">+</button>
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section class="c05-section compact">
+        <h2>Education</h2>
+
+        <div class="repeat-group" data-repeat>
+          <div class="repeat-item" data-item>
+            <p contenteditable="true">Degree — University (Year)</p>
+          </div>
+
+          <button class="add-btn" data-add="item">+</button>
+        </div>
+      </section>
+
+    </div>
+
+  </div>
 
 </div>
 
 <style>
-  .creative-05 {
-    font-family: Inter, sans-serif;
-    max-width: 1000px;
-    margin: auto;
-    background: #f9fafb;
-  }
+/* =========================
+   CREATIVE 05 – DUAL PLANE
+========================= */
 
-  /* HERO */
-  .creative-05 .hero {
-    background: linear-gradient(135deg, #fde68a, #fca5a5, #c4b5fd);
-    padding: 80px 40px;
-    text-align: center;
-    border-bottom-left-radius: 40px;
-    border-bottom-right-radius: 40px;
-  }
+.resume.creative-05 {
+  position: relative;
+  font-family: Inter, system-ui, sans-serif;
+  max-width: 1200px;
+  margin: auto;
+  background: #ffffff;
+  color: #0f172a;
+  overflow: hidden;
+}
 
-  .creative-05 .hero h1 {
-    font-size: 48px;
-    margin-bottom: 6px;
-    color: #111827;
-  }
+/* BACKGROUND LAYER */
+.c05-bg-layer {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 15% 20%, #c7d2fe 0%, transparent 45%),
+    radial-gradient(circle at 85% 80%, #fde68a 0%, transparent 40%);
+  z-index: 0;
+}
 
-  .creative-05 .hero p {
-    font-size: 16px;
-    margin: 4px 0;
-    color: #374151;
-  }
+/* CONTENT LAYER */
+.c05-content {
+  position: relative;
+  z-index: 2;
+  padding: 96px 88px;
+}
 
-  /* CONTENT */
-  .creative-05 .content {
-    padding: 56px 40px;
-    display: grid;
-    gap: 32px;
-  }
+/* HEADER */
+.c05-header {
+  max-width: 760px;
+  margin-bottom: 80px;
+}
 
-  .creative-05 .card {
-    background: #ffffff;
-    padding: 32px 36px;
-    border-radius: 24px;
-    box-shadow: 0 25px 60px rgba(0,0,0,0.08);
-  }
+.c05-header h1 {
+  font-size: 64px;
+  margin: 0;
+}
 
-  .creative-05 .card.highlight {
-    background: linear-gradient(135deg, #6366f1, #8b5cf6);
-    color: #ffffff;
-  }
+.c05-role {
+  font-size: 18px;
+  color: #475569;
+  margin: 10px 0 24px;
+}
 
-  .creative-05 .card.highlight h2 {
-    color: #ffffff;
-  }
+.c05-meta span {
+  display: inline-block;
+  margin-right: 28px;
+  font-size: 14px;
+  color: #64748b;
+}
 
-  .creative-05 h2 {
-    font-size: 17px;
-    margin-bottom: 12px;
-    color: #111827;
-  }
+/* SECTIONS */
+.c05-section {
+  margin-bottom: 72px;
+  max-width: 760px;
+}
 
-  .creative-05 p {
-    font-size: 15px;
-    line-height: 1.8;
-    color: #374151;
-  }
+.c05-section.profile {
+  max-width: 640px;
+}
 
-  .creative-05 .card.highlight p {
-    color: #f9fafb;
-  }
+.c05-section.compact {
+  margin-bottom: 0;
+}
+
+/* ROLE */
+.c05-role-head {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.c05-role-head span {
+  font-size: 13px;
+  color: #64748b;
+}
+
+/* SPLIT */
+.c05-split {
+  display: flex;
+  gap: 80px;
+}
+
+/* HEADINGS */
+h2 {
+  font-size: 12px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+  color: #4338ca;
+}
+
+/* BULLETS */
+.repeat-item p {
+  position: relative;
+  padding-left: 18px;
+  margin: 0;
+}
+
+.repeat-item p::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #4338ca;
+}
 </style>

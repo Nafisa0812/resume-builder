@@ -1,53 +1,69 @@
+const DATA_KEY = "resumeData";
+
+let resumeData = JSON.parse(localStorage.getItem(DATA_KEY)) || {
+  name: "",
+  title: "",
+  contact: "",
+  experience: [],
+  education: [],
+  skills: [],
+  theme: {
+    color: "#2563eb",
+    font: "Inter"
+  }
+};
+
 document.addEventListener("DOMContentLoaded", () => {
+  const preview = document.getElementById("preview");
 
-  /* LOAD TEMPLATE */
-  const selectedTemplate =
-    localStorage.getItem("selectedTemplate") || "modern-04";
+  const templatePath =
+    localStorage.getItem("selectedTemplate") ||
+    "templates/minimal/minimal-01.html";
 
-  fetch(`templates/modern/${selectedTemplate}.html`)
+  fetch(templatePath)
     .then(res => res.text())
     .then(html => {
-      document.getElementById("preview").innerHTML = html;
-      bindInputs();
+      preview.innerHTML = html;
+      applyTheme();
+      bindEditableFields();
+      applyData();
     });
-
-  /* TEXT BINDING */
-  function bindText(inputId, targetId) {
-    const input = document.getElementById(inputId);
-    input.addEventListener("input", e => {
-      const el = document.getElementById(targetId);
-      if (el) el.textContent = e.target.value;
-    });
-  }
-
-  /* LIST BINDING */
-  function bindList(inputId, targetId) {
-    const input = document.getElementById(inputId);
-    input.addEventListener("input", e => {
-      const list = document.getElementById(targetId);
-      if (!list) return;
-      list.innerHTML = "";
-      e.target.value
-        .split("\n")
-        .filter(l => l.trim())
-        .forEach(line => {
-          const li = document.createElement("li");
-          li.textContent = line;
-          list.appendChild(li);
-        });
-    });
-  }
-
-  /* CONNECT EVERYTHING */
-  function bindInputs() {
-    bindText("nameInput", "name");
-    bindText("titleInput", "title");
-    bindText("emailInput", "email");
-    bindText("profileInput", "profile");
-
-    bindList("experienceInput", "experienceList");
-    bindList("educationInput", "educationList");
-    bindList("skillsInput", "skillsList");
-  }
-
 });
+
+/* ---------- DATA BINDING ---------- */
+
+function bindEditableFields() {
+  document.querySelectorAll("[contenteditable]").forEach(el => {
+    el.addEventListener("input", () => {
+      const key = el.dataset.key;
+      if (!key) return;
+
+      resumeData[key] = el.innerText;
+      saveData();
+    });
+  });
+}
+
+function applyData() {
+  document.querySelectorAll("[data-key]").forEach(el => {
+    const key = el.dataset.key;
+    if (resumeData[key]) {
+      el.innerText = resumeData[key];
+    }
+  });
+}
+
+function saveData() {
+  localStorage.setItem(DATA_KEY, JSON.stringify(resumeData));
+}
+
+/* ---------- THEME ---------- */
+
+function applyTheme() {
+  document.documentElement.style.setProperty(
+    "--accent",
+    resumeData.theme.color
+  );
+  document.documentElement.style.fontFamily =
+    resumeData.theme.font;
+}

@@ -2,91 +2,44 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Resume Builder – Editor</title>
+  <title>Resume Editor</title>
   <link rel="stylesheet" href="css/editor.css" />
 </head>
+
 <body>
 
-  <!-- TOP BAR -->
-  <div class="editor-topbar">
-    <div class="logo">ResumeBuilder</div>
-    <button class="save-btn">Save</button>
+<header class="editor-topbar">
+  <div class="logo">ResumeBuilder</div>
+  <div class="top-actions">
+    <button class="save-btn">Download PDF</button>
+    <button id="logout-btn" class="logout-btn">Logout</button>
+  </div>
+</header>
+
+<div class="editor-wrapper">
+  <!-- RESUME ONLY -->
+  <div id="preview" class="resume-canvas"></div>
+</div>
+<!-- AI ASSISTANT (OUTSIDE PREVIEW) -->
+<div id="ai-assistant" class="ai-assistant">
+  <div class="ai-header">
+    <strong>AI Resume Assistant</strong>
   </div>
 
-  <!-- APP LAYOUT -->
-  <div class="app">
-
-    <!-- SIDEBAR -->
-    <aside class="sidebar">
-      <h2>Resume</h2>
-      <button class="active" onclick="showSection('profileSection', this)">Profile</button>
-      <button onclick="showSection('experienceSection', this)">Experience</button>
-      <button onclick="showSection('educationSection', this)">Education</button>
-      <button onclick="showSection('skillsSection', this)">Skills</button>
-    </aside>
-
-    <!-- EDITOR -->
-    <main class="editor">
-
-      <!-- PROFILE -->
-      <div class="editor-section active" id="profileSection">
-        <h3>Profile</h3>
-        <input id="nameInput" placeholder="Full Name" />
-        <input id="titleInput" placeholder="Job Title" />
-        <input id="emailInput" placeholder="Email" />
-        <textarea id="profileInput" placeholder="Professional summary"></textarea>
-      </div>
-
-      <!-- EXPERIENCE -->
-      <div class="editor-section" id="experienceSection">
-        <h3>Experience</h3>
-        <textarea
-          id="experienceInput"
-          placeholder="Each line will become a bullet point"></textarea>
-      </div>
-
-      <!-- EDUCATION -->
-      <div class="editor-section" id="educationSection">
-        <h3>Education</h3>
-        <textarea
-          id="educationInput"
-          placeholder="Each line will become a bullet point"></textarea>
-      </div>
-
-      <!-- SKILLS -->
-      <div class="editor-section" id="skillsSection">
-        <h3>Skills</h3>
-        <textarea
-          id="skillsInput"
-          placeholder="Each line will become a skill"></textarea>
-      </div>
-
-    </main>
-
-    <!-- PREVIEW -->
-    <section class="preview">
-      <div id="preview"></div>
-    </section>
-
+  <div class="ai-body" id="ai-output">
+    <p>Select text in your resume and ask for help.</p>
   </div>
 
-  <!-- SCRIPT -->
-  <script src="js/editor.js"></script>
+  <div class="ai-input">
+    <textarea id="ai-prompt" placeholder="Ask for help…"></textarea>
+    <button id="ai-send">Ask</button>
+  </div>
+</div>
 
-  <!-- SECTION SWITCH SCRIPT -->
-  <script>
-    function showSection(id, btn) {
-      document.querySelectorAll(".editor-section").forEach(sec =>
-        sec.classList.remove("active")
-      );
-      document.getElementById(id).classList.add("active");
-
-      document.querySelectorAll(".sidebar button").forEach(b =>
-        b.classList.remove("active")
-      );
-      btn.classList.add("active");
-    }
-  </script>
+<!-- SCRIPTS -->
+<script type="module" src="js/editor.js"></script>
+<script type="module" src="js/auth.js"></script>
+<script type="module" src="js/ai.js"></script>
 
 </body>
 </html>

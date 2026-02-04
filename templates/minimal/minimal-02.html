@@ -1,92 +1,159 @@
 <div class="resume minimal-02">
 
-  <!-- HEADER -->
-  <header class="resume-header">
-    <h1 id="name">Your Name</h1>
-    <p id="title" class="job-title">Job Title</p>
-    <p id="email" class="contact">email@example.com</p>
-  </header>
+  <!-- SIDEBAR -->
+  <aside class="m02-sidebar">
+    <h1 contenteditable="true" data-key="name">Your Name</h1>
+    <p class="m02-role" contenteditable="true" data-key="title">Job Title</p>
 
-  <hr />
+    <div class="m02-block">
+      <h3>Contact</h3>
 
-  <!-- EXPERIENCE -->
-  <section class="resume-section">
-    <h2>Experience</h2>
-    <p id="experience">
-      Describe your work experience here. Focus on impact and results.
-    </p>
-  </section>
+      <!-- CONTACT (wrapped as ONE logical field) -->
+      <div contenteditable="true" data-key="contact">
+        <p>email@example.com</p>
+        <p>+91 98765 43210</p>
+        <p>City, Country</p>
+      </div>
+    </div>
 
-  <!-- EDUCATION -->
-  <section class="resume-section">
-    <h2>Education</h2>
-    <p id="education">
-      Add your education details here.
-    </p>
-  </section>
+    <div class="m02-block">
+      <h3>Skills</h3>
 
-  <!-- SKILLS -->
-  <section class="resume-section">
-    <h2>Skills</h2>
-    <p id="skills">
-      List your skills here.
-    </p>
-  </section>
+      <div class="repeat-group" data-repeat>
+        <div class="repeat-item" data-item>
+          <p contenteditable="true" data-key="skills">JavaScript</p>
+        </div>
+
+        <button class="add-btn" data-add-item type="button">+</button>
+      </div>
+
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="m02-main">
+
+    <!-- SUMMARY -->
+    <section>
+      <h2>Professional Summary</h2>
+      <p contenteditable="true" data-key="profile">
+        Motivated professional with experience delivering high-quality work,
+        collaborating across teams, and continuously improving processes.
+      </p>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section>
+      <h2>Experience</h2>
+
+      <div class="repeat-section" data-repeat-section>
+
+        <div class="section-item" data-section-item>
+          <p contenteditable="true" data-key="experience">
+            <strong>Job Title — Company</strong>
+          </p>
+
+          <p class="m02-meta" contenteditable="true">2022 – Present</p>
+
+          <div class="repeat-group" data-repeat>
+            <div class="repeat-item" data-item>
+              <p contenteditable="true">
+                Describe your role, responsibilities, and achievements
+              </p>
+            </div>
+
+            <button class="add-btn" data-add-item type="button">+</button>
+          </div>
+        </div>
+
+        <button class="add-btn section-btn" data-add-section type="button">
+          + Add Role
+        </button>
+
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section>
+      <h2>Education</h2>
+
+      <div class="repeat-group" data-repeat>
+        <div class="repeat-item" data-item>
+          <p contenteditable="true" data-key="education">
+            Degree Name — University Name (Year)
+          </p>
+        </div>
+
+        <button class="add-btn" data-add-item type="button">+</button>
+      </div>
+
+    </section>
+
+  </main>
 
 </div>
 
 <style>
-  .resume.minimal-02 {
-    font-family: 'Inter', sans-serif;
-    background: #ffffff;
-    padding: 48px;
-    max-width: 700px;
-    margin: auto;
-    color: #111827;
-  }
+/* =========================
+   MINIMAL 02 – SIDEBAR (EDITABLE)
+========================= */
 
-  .resume-header {
-    text-align: left;
-  }
+.resume.minimal-02 {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  max-width: 960px;
+  margin: auto;
+  background: #ffffff;
+  font-family: Inter, system-ui, sans-serif;
+  color: #111827;
+  line-height: 1.6;
+}
 
-  .resume-header h1 {
-    font-size: 34px;
-    font-weight: 600;
-    margin-bottom: 4px;
-  }
+/* Sidebar */
+.m02-sidebar {
+  background: #f8fafc;
+  padding: 48px 28px;
+}
 
-  .job-title {
-    font-size: 16px;
-    color: #6b7280;
-    margin-bottom: 8px;
-  }
+.m02-sidebar h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0;
+}
 
-  .contact {
-    font-size: 14px;
-    color: #374151;
-  }
+.m02-role {
+  font-size: 14px;
+  color: #475569;
+  margin: 6px 0 24px;
+}
 
-  hr {
-    border: none;
-    border-top: 1px solid #e5e7eb;
-    margin: 28px 0;
-  }
+.m02-block {
+  margin-bottom: 28px;
+}
 
-  .resume-section {
-    margin-bottom: 26px;
-  }
+.m02-block h3 {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-bottom: 10px;
+  color: #334155;
+}
 
-  .resume-section h2 {
-    font-size: 14px;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: #374151;
-    margin-bottom: 8px;
-  }
+/* Main */
+.m02-main {
+  padding: 56px;
+}
 
-  .resume-section p {
-    font-size: 15px;
-    line-height: 1.6;
-    color: #111827;
-  }
+.m02-main h2 {
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 12px;
+}
+
+.m02-meta {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 4px 0 6px;
+}
 </style>

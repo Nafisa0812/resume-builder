@@ -1,90 +1,139 @@
 <div class="resume minimal-04">
 
-  <div class="left-bar"></div>
+  <!-- HEADER -->
+  <header class="m04-header">
+    <h1 contenteditable="true" data-key="name">Your Name</h1>
+    <p class="m04-title" contenteditable="true" data-key="title">
+      Job Title
+    </p>
+    <p class="m04-contact" contenteditable="true" data-key="contact">
+      email@example.com · +91 98765 43210 · City, Country
+    </p>
+  </header>
 
-  <div class="content">
+  <!-- EXPERIENCE CARD -->
+  <section class="m04-card">
+    <h2>Experience</h2>
 
-    <!-- HEADER -->
-    <header class="resume-header">
-      <h1 id="name">Your Name</h1>
-      <p id="title">Job Title</p>
-      <p id="email">email@example.com</p>
-    </header>
+    <div class="repeat-section" data-repeat-section>
 
-    <!-- EXPERIENCE -->
-    <section class="resume-section">
-      <h2>Experience</h2>
-      <p id="experience">
-        Highlight your key professional experiences here with concise bullet-style text.
-      </p>
-    </section>
+      <div class="section-item" data-section-item>
+        <p contenteditable="true" data-key="experience">
+          <strong>Job Title — Company</strong>
+        </p>
 
-    <!-- EDUCATION -->
-    <section class="resume-section">
-      <h2>Education</h2>
-      <p id="education">
-        Your education details go here.
-      </p>
-    </section>
+        <div class="repeat-group" data-repeat>
+          <div class="repeat-item" data-item>
+            <p contenteditable="true">
+              Delivered measurable results and owned key responsibilities
+            </p>
+          </div>
 
-    <!-- SKILLS -->
-    <section class="resume-section">
-      <h2>Skills</h2>
-      <p id="skills">
-        List your core skills here.
-      </p>
-    </section>
+          <button class="add-btn" data-add-item type="button">+</button>
+        </div>
+      </div>
 
-  </div>
+      <button class="add-btn section-btn" data-add-section type="button">
+        + Add Role
+      </button>
+
+    </div>
+  </section>
+
+  <!-- EDUCATION CARD -->
+  <section class="m04-card">
+    <h2>Education</h2>
+
+    <div class="repeat-group" data-repeat>
+      <div class="repeat-item" data-item>
+        <p contenteditable="true" data-key="education">
+          Degree — University (Year)
+        </p>
+      </div>
+
+      <button class="add-btn" data-add-item type="button">+</button>
+    </div>
+  </section>
+
+  <!-- SKILLS CARD -->
+  <section class="m04-card">
+    <h2>Skills</h2>
+
+    <div class="repeat-group" data-repeat>
+      <div class="repeat-item" data-item>
+        <p contenteditable="true" data-key="skills">JavaScript</p>
+      </div>
+
+      <button class="add-btn" data-add-item type="button">+</button>
+    </div>
+  </section>
 
 </div>
 
 <style>
-  .resume.minimal-04 {
-    display: grid;
-    grid-template-columns: 6px 1fr;
-    max-width: 760px;
-    margin: auto;
-    background: #ffffff;
-    font-family: 'Inter', sans-serif;
-    color: #111827;
-  }
+/* =========================
+   MINIMAL 04 – SOFT CARDS
+========================= */
 
-  .left-bar {
-    background: #111827;
-  }
+.resume.minimal-04 {
+  font-family: Inter, system-ui, sans-serif;
+  max-width: 900px;
+  margin: auto;
+  padding: 64px;
+  background: #ffffff;
+  color: #0f172a;
+  line-height: 1.7;
+}
 
-  .content {
-    padding: 40px 44px;
-  }
+/* Header */
+.m04-header {
+  margin-bottom: 48px;
+}
 
-  .resume-header h1 {
-    font-size: 34px;
-    font-weight: 700;
-    margin-bottom: 6px;
-  }
+.m04-header h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin: 0;
+}
 
-  .resume-header p {
-    font-size: 14px;
-    color: #4b5563;
-    margin: 2px 0;
-  }
+.m04-title {
+  font-size: 16px;
+  color: #475569;
+  margin: 6px 0;
+}
 
-  .resume-section {
-    margin-top: 26px;
-  }
+.m04-contact {
+  font-size: 14px;
+  color: #64748b;
+}
 
-  .resume-section h2 {
-    font-size: 12px;
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
-    font-weight: 600;
-    margin-bottom: 6px;
-    color: #111827;
-  }
+/* Cards */
+.m04-card {
+  background: #f8fafc;
+  border-radius: 14px;
+  padding: 28px 32px;
+  margin-bottom: 32px;
+}
 
-  .resume-section p {
-    font-size: 14.5px;
-    line-height: 1.6;
-  }
+/* Section titles */
+.m04-card h2 {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  margin-bottom: 16px;
+  color: #334155;
+}
+
+/* Bullet visuals */
+.repeat-item p {
+  position: relative;
+  padding-left: 18px;
+}
+
+.repeat-item p::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #4f46e5;
+}
 </style>

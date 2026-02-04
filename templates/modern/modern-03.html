@@ -1,106 +1,196 @@
-<div class="resume modern modern-03">
+<div class="resume modern-03-wrapper">
 
-  <!-- HEADER BAR -->
-  <header class="topbar">
-    <div>
-      <h1 id="name">Your Name</h1>
-      <p id="title">Job Title</p>
+  <div class="resume modern-03">
+
+    <!-- HEADER -->
+    <header class="mo3-header">
+      <h1 contenteditable="true">Your Name</h1>
+      <p class="mo3-title" contenteditable="true">Job Title</p>
+
+      <div class="mo3-contact">
+        <span contenteditable="true">email@example.com</span>
+        <span contenteditable="true">+91 98765 43210</span>
+        <span contenteditable="true">City, Country</span>
+      </div>
+    </header>
+
+    <!-- BODY -->
+    <div class="mo3-body">
+
+      <!-- EXPERIENCE -->
+      <section class="mo3-section">
+        <h2>Experience</h2>
+
+        <div class="repeat-section" data-repeat-section>
+
+          <!-- ROLE -->
+          <div class="section-item mo3-role" data-section-item>
+
+            <div class="mo3-role-head">
+              <strong contenteditable="true">Job Title — Company</strong>
+              <span contenteditable="true">2022 – Present</span>
+            </div>
+
+            <div class="repeat-group" data-repeat>
+              <div class="repeat-item" data-item>
+                <p contenteditable="true">
+                  Contributed to projects, collaborated with teams,
+                  and delivered measurable outcomes.
+                </p>
+              </div>
+
+              <button class="add-btn" data-add="item" type="button">+</button>
+            </div>
+
+          </div>
+
+          <button class="add-btn section-btn" data-add="section" type="button">
+            + Add Role
+          </button>
+
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="mo3-section mo3-split">
+        <div>
+          <h2>Skills</h2>
+
+          <div class="repeat-group" data-repeat>
+            <div class="repeat-item" data-item>
+              <p contenteditable="true">JavaScript · HTML · CSS</p>
+            </div>
+
+            <button class="add-btn" data-add="item" type="button">+</button>
+          </div>
+        </div>
+
+        <!-- EDUCATION -->
+        <div>
+          <h2>Education</h2>
+
+          <div class="repeat-group" data-repeat>
+            <div class="repeat-item" data-item>
+              <p contenteditable="true">
+                Degree — University (Year)
+              </p>
+            </div>
+
+            <button class="add-btn" data-add="item" type="button">+</button>
+          </div>
+        </div>
+      </section>
+
     </div>
-    <p id="email">email@example.com</p>
-  </header>
-
-  <!-- GRID -->
-  <div class="grid">
-
-    <section class="panel wide">
-      <h2>Experience</h2>
-      <p id="experience">
-        Describe your professional experience here. Focus on impact,
-        achievements, and responsibilities.
-      </p>
-    </section>
-
-    <section class="panel">
-      <h2>Education</h2>
-      <p id="education">
-        Add your education details here.
-      </p>
-    </section>
-
-    <section class="panel">
-      <h2>Skills</h2>
-      <p id="skills">
-        Skill one<br>
-        Skill two<br>
-        Skill three<br>
-        Skill four
-      </p>
-    </section>
 
   </div>
 
 </div>
 
 <style>
-  .modern-03 {
-    font-family: Inter, sans-serif;
-    max-width: 1000px;
-    margin: auto;
-    background: #f3f4f6;
-    padding: 24px;
-  }
+/* =========================
+   MODERN 03 – SPLIT CANVAS
+========================= */
 
-  .modern-03 .topbar {
-    background: #111827;
-    color: #ffffff;
-    padding: 24px 32px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-radius: 14px;
-    margin-bottom: 24px;
-  }
+/* Canvas */
+.modern-03-wrapper {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  padding: 80px 24px;
+}
 
-  .modern-03 h1 {
-    margin: 0;
-    font-size: 28px;
-  }
+/* Resume sheet */
+.resume.modern-03 {
+  font-family: Inter, system-ui, sans-serif;
+  max-width: 980px;
+  margin: auto;
+  background: #ffffff;
+  color: #0f172a;
+  border-radius: 20px;
+  padding: 64px 72px;
+  line-height: 1.7;
+}
 
-  .modern-03 .topbar p {
-    margin: 4px 0 0;
-    font-size: 14px;
-    opacity: 0.85;
-  }
+/* Header */
+.mo3-header {
+  margin-bottom: 56px;
+}
 
-  .modern-03 .grid {
-    display: grid;
-    grid-template-columns: 2fr 1fr;
-    gap: 20px;
-  }
+.mo3-header h1 {
+  font-size: 44px;
+  margin: 0;
+}
 
-  .modern-03 .panel {
-    background: #ffffff;
-    border-radius: 14px;
-    padding: 20px 24px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-  }
+.mo3-title {
+  font-size: 16px;
+  color: #475569;
+  margin: 6px 0 14px;
+}
 
-  .modern-03 .panel.wide {
-    grid-column: span 2;
-  }
+.mo3-contact span {
+  font-size: 14px;
+  color: #64748b;
+  margin-right: 18px;
+}
 
-  .modern-03 h2 {
-    font-size: 14px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    margin-bottom: 10px;
-    color: #2563eb;
-  }
+/* Sections */
+.mo3-section {
+  margin-bottom: 56px;
+}
 
-  .modern-03 p {
-    font-size: 14.5px;
-    line-height: 1.7;
-    color: #374151;
-    margin: 0;
-  }
+.mo3-section h2 {
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+  color: #0f172a;
+}
+
+/* Role */
+.mo3-role {
+  margin-bottom: 28px;
+}
+
+.mo3-role-head {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.mo3-role-head span {
+  font-size: 13px;
+  color: #64748b;
+}
+
+/* Split row */
+.mo3-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+}
+
+/* + Buttons */
+.add-btn {
+  display: inline-block;
+  margin-top: 6px;
+  background: none;
+  border: 1px dashed #0f172a;
+  color: #0f172a;
+  border-radius: 6px;
+  padding: 2px 10px;
+  cursor: pointer;
+}
+
+/* Bullets */
+.repeat-item p {
+  position: relative;
+  padding-left: 18px;
+  margin: 0;
+}
+
+.repeat-item p::before {
+  content: "^";
+  position: absolute;
+  left: 0;
+  color: #0f172a;
+}
 </style>

@@ -1,40 +1,219 @@
 <div class="resume modern-04">
 
-  <!-- HEADER -->
-  <div class="resume-header">
-    <h1 id="name">Your Name</h1>
-    <p id="title">Job Title</p>
-    <p id="email">email@example.com</p>
+  <!-- GRADIENT HEADER -->
+  <header class="mo4-hero">
+    <h1 contenteditable="true">Your Name</h1>
+    <p contenteditable="true" class="mo4-role">Job Title</p>
+
+    <div class="mo4-contact">
+      <span contenteditable="true">email@example.com</span>
+      <span contenteditable="true">+91 98765 43210</span>
+      <span contenteditable="true">City, Country</span>
+    </div>
+  </header>
+
+  <!-- BODY -->
+  <div class="mo4-body">
+
+    <!-- PROFILE -->
+    <section class="mo4-section">
+      <h2>Profile</h2>
+      <p contenteditable="true">
+        Creative and driven professional with experience building impactful
+        solutions, collaborating across teams, and adapting quickly in
+        fast-paced environments.
+      </p>
+    </section>
+
+    <!-- EXPERIENCE TIMELINE -->
+    <section class="mo4-section">
+      <h2>Experience</h2>
+
+      <div class="repeat-section mo4-timeline" data-repeat-section>
+
+        <!-- ROLE -->
+        <div class="section-item mo4-node" data-section-item>
+
+          <div class="mo4-node-header">
+            <strong contenteditable="true">Job Title — Company</strong>
+            <span contenteditable="true">2022 – Present</span>
+          </div>
+
+          <div class="repeat-group" data-repeat>
+            <div class="repeat-item" data-item>
+              <p contenteditable="true">
+                Worked on initiatives that improved outcomes and team efficiency.
+              </p>
+            </div>
+
+            <button class="add-btn" data-add="item" type="button">+</button>
+          </div>
+
+        </div>
+
+        <button class="add-btn section-btn" data-add="section" type="button">
+          + Add Role
+        </button>
+
+      </div>
+    </section>
+
+    <!-- SKILLS + EDUCATION -->
+    <section class="mo4-split">
+
+      <!-- SKILLS -->
+      <div class="mo4-section">
+        <h2>Skills</h2>
+
+        <div class="repeat-group" data-repeat>
+          <div class="repeat-item" data-item>
+            <p contenteditable="true">Communication · Design · Strategy</p>
+          </div>
+
+          <button class="add-btn" data-add="item" type="button">+</button>
+        </div>
+      </div>
+
+      <!-- EDUCATION -->
+      <div class="mo4-section">
+        <h2>Education</h2>
+
+        <div class="repeat-group" data-repeat>
+          <div class="repeat-item" data-item>
+            <p contenteditable="true">
+              Degree — University (Year)
+            </p>
+          </div>
+
+          <button class="add-btn" data-add="item" type="button">+</button>
+        </div>
+      </div>
+
+    </section>
+
   </div>
 
-  <!-- PROFILE -->
-  <section class="resume-section">
-    <h2>Profile</h2>
-    <p id="profile">Your professional summary will appear here.</p>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section class="resume-section">
-    <h2>Experience</h2>
-    <ul id="experienceList">
-      <li>Experience will appear here</li>
-    </ul>
-  </section>
-
-  <!-- EDUCATION -->
-  <section class="resume-section">
-    <h2>Education</h2>
-    <ul id="educationList">
-      <li>Education will appear here</li>
-    </ul>
-  </section>
-
-  <!-- SKILLS -->
-  <section class="resume-section">
-    <h2>Skills</h2>
-    <ul id="skillsList">
-      <li>Skills will appear here</li>
-    </ul>
-  </section>
-
 </div>
+
+<style>
+/* =========================
+   MODERN 04 – PINK / PURPLE
+========================= */
+
+.resume.modern-04 {
+  font-family: Inter, system-ui, sans-serif;
+  max-width: 980px;
+  margin: auto;
+  background: #ffffff;
+  color: #0f172a;
+  line-height: 1.7;
+}
+
+/* HERO HEADER */
+.mo4-hero {
+  background: linear-gradient(135deg, #ec4899, #8b5cf6);
+  color: #ffffff;
+  padding: 64px 56px;
+}
+
+.mo4-hero h1 {
+  font-size: 44px;
+  margin: 0;
+}
+
+.mo4-role {
+  font-size: 17px;
+  margin: 8px 0 16px;
+  opacity: 0.95;
+}
+
+.mo4-contact span {
+  font-size: 14px;
+  margin-right: 18px;
+  opacity: 0.9;
+}
+
+/* BODY */
+.mo4-body {
+  padding: 56px;
+}
+
+/* SECTIONS */
+.mo4-section {
+  margin-bottom: 56px;
+}
+
+.mo4-section h2 {
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  color: #8b5cf6;
+}
+
+/* TIMELINE */
+.mo4-timeline {
+  border-left: 3px solid #f0abfc;
+  padding-left: 32px;
+}
+
+.mo4-node {
+  position: relative;
+  margin-bottom: 36px;
+}
+
+.mo4-node::before {
+  content: "";
+  position: absolute;
+  left: -41px;
+  top: 4px;
+  width: 14px;
+  height: 14px;
+  background: linear-gradient(135deg, #ec4899, #8b5cf6);
+  border-radius: 50%;
+}
+
+.mo4-node-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.mo4-node-header span {
+  font-size: 13px;
+  color: #64748b;
+}
+
+/* SPLIT */
+.mo4-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+}
+
+/* + BUTTONS */
+.add-btn {
+  display: inline-block;
+  margin-top: 6px;
+  background: none;
+  border: 1px dashed #8b5cf6;
+  color: #8b5cf6;
+  border-radius: 6px;
+  padding: 2px 10px;
+  cursor: pointer;
+}
+
+/* BULLETS */
+.repeat-item p {
+  position: relative;
+  padding-left: 18px;
+  margin: 0;
+}
+
+.repeat-item p::before {
+  content: "*";
+  position: absolute;
+  left: 0;
+  color: #ec4899;
+}
+</style>

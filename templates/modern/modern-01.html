@@ -1,105 +1,200 @@
-<div class="resume modern modern-01">
+<div class="resume modern-01">
 
-  <!-- LEFT COLUMN -->
-  <aside class="sidebar">
-    <h1 id="name">Your Name</h1>
-    <p id="title" class="title">Job Title</p>
-    <p id="email" class="email">email@example.com</p>
-
-    <div class="sidebar-section">
-      <h2>Skills</h2>
-      <p id="skills">
-        Skill one<br>
-        Skill two<br>
-        Skill three
-      </p>
+  <!-- HEADER -->
+  <header class="m01-header">
+    <div>
+      <h1 contenteditable="true">Your Name</h1>
+      <p class="m01-title" contenteditable="true">Job Title</p>
     </div>
-  </aside>
 
-  <!-- RIGHT COLUMN -->
-  <main class="main-content">
+    <div class="m01-contact">
+      <p contenteditable="true">email@example.com</p>
+      <p contenteditable="true">+91 98765 43210</p>
+      <p contenteditable="true">City, Country</p>
+    </div>
+  </header>
 
-    <section class="content-section">
-      <h2>Experience</h2>
-      <p id="experience">
-        Describe your professional experience here. Focus on achievements and responsibilities.
-      </p>
+  <!-- PROFILE -->
+  <section class="m01-section">
+    <h2>Profile</h2>
+    <p contenteditable="true">
+      Design-oriented professional with experience building thoughtful,
+      user-focused solutions and collaborating across disciplines.
+    </p>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="m01-section">
+    <h2>Experience</h2>
+
+    <div class="repeat-section" data-repeat-section>
+
+      <!-- ROLE (THIS IS WHAT GETS CLONED) -->
+      <div class="section-item m01-role" data-section-item>
+
+        <div class="m01-role-head">
+          <strong contenteditable="true">Job Title — Company</strong>
+          <span contenteditable="true">2022 – Present</span>
+        </div>
+
+        <!-- BULLETS -->
+        <div class="repeat-group" data-repeat>
+
+          <div class="repeat-item" data-item>
+            <p contenteditable="true">
+              Led initiatives, shipped features, and contributed to measurable outcomes.
+            </p>
+          </div>
+
+          <button class="add-btn" data-add="item" type="button">+</button>
+        </div>
+
+      </div>
+
+      <!-- ADD ROLE -->
+      <button class="add-btn section-btn" data-add="section" type="button">
+        + Add Role
+      </button>
+
+    </div>
+  </section>
+
+  <!-- SKILLS + EDUCATION -->
+  <section class="m01-grid">
+
+    <!-- SKILLS -->
+    <section class="m01-section">
+      <h2>Skills</h2>
+
+      <div class="repeat-group" data-repeat>
+        <div class="repeat-item" data-item>
+          <p contenteditable="true">JavaScript</p>
+        </div>
+
+        <button class="add-btn" data-add="item" type="button">+</button>
+      </div>
     </section>
 
-    <section class="content-section">
+    <!-- EDUCATION -->
+    <section class="m01-section">
       <h2>Education</h2>
-      <p id="education">
-        Add your education details here.
-      </p>
+
+      <div class="repeat-group" data-repeat>
+        <div class="repeat-item" data-item>
+          <p contenteditable="true">Degree — University (Year)</p>
+        </div>
+
+        <button class="add-btn" data-add="item" type="button">+</button>
+      </div>
     </section>
 
-  </main>
+  </section>
 
 </div>
 
 <style>
-  .modern-01 {
-    display: grid;
-    grid-template-columns: 260px 1fr;
-    max-width: 900px;
-    margin: auto;
-    font-family: Inter, sans-serif;
-    background: #ffffff;
-    color: #111827;
-  }
+/* =========================
+   MODERN 01 – FIXED & SAFE
+========================= */
 
-  .modern-01 .sidebar {
-    background: #111827;
-    color: #ffffff;
-    padding: 32px 24px;
-  }
+.resume.modern-01 {
+  font-family: Inter, system-ui, sans-serif;
+  max-width: 980px;
+  margin: auto;
+  padding: 64px;
+  background: #ffffff;
+  color: #0f172a;
+  line-height: 1.7;
+}
 
-  .modern-01 .sidebar h1 {
-    font-size: 28px;
-    margin-bottom: 4px;
-  }
+/* Header */
+.m01-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  border-bottom: 4px solid #4f46e5;
+  padding-bottom: 24px;
+  margin-bottom: 48px;
+}
 
-  .modern-01 .title {
-    font-size: 14px;
-    margin-bottom: 16px;
-    color: #d1d5db;
-  }
+.m01-header h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin: 0;
+}
 
-  .modern-01 .email {
-    font-size: 13px;
-    margin-bottom: 24px;
-    color: #9ca3af;
-  }
+.m01-title {
+  font-size: 16px;
+  color: #475569;
+  margin-top: 6px;
+}
 
-  .modern-01 .sidebar-section h2 {
-    font-size: 13px;
-    text-transform: uppercase;
-    margin-bottom: 8px;
-    letter-spacing: 1px;
-  }
+.m01-contact p {
+  font-size: 14px;
+  color: #475569;
+  margin: 2px 0;
+  text-align: right;
+}
 
-  .modern-01 .sidebar-section p {
-    font-size: 14px;
-    line-height: 1.6;
-  }
+/* Sections */
+.m01-section {
+  margin-bottom: 48px;
+}
 
-  .modern-01 .main-content {
-    padding: 36px 40px;
-  }
+h2 {
+  font-size: 13px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+  color: #4f46e5;
+}
 
-  .modern-01 .content-section {
-    margin-bottom: 32px;
-  }
+/* Role */
+.m01-role {
+  margin-bottom: 28px;
+}
 
-  .modern-01 .content-section h2 {
-    font-size: 15px;
-    margin-bottom: 8px;
-    border-bottom: 2px solid #e5e7eb;
-    padding-bottom: 4px;
-  }
+.m01-role-head {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
 
-  .modern-01 .content-section p {
-    font-size: 14.5px;
-    line-height: 1.7;
-  }
+.m01-role-head span {
+  font-size: 13px;
+  color: #64748b;
+}
+
+/* Grid */
+.m01-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+}
+
+/* Buttons */
+.add-btn {
+  display: inline-block;
+  margin-top: 6px;
+  background: none;
+  border: 1px dashed #4f46e5;
+  color: #4f46e5;
+  border-radius: 6px;
+  padding: 2px 10px;
+  cursor: pointer;
+}
+
+/* Bullets */
+.repeat-item p {
+  position: relative;
+  padding-left: 18px;
+  margin: 0;
+}
+
+.repeat-item p::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #4f46e5;
+}
 </style>

@@ -1,140 +1,209 @@
-<div class="resume creative creative-03">
+<div class="resume creative-03">
 
-  <!-- HERO -->
-  <section class="hero">
-    <h1 id="name">Your Name</h1>
-    <p id="title">Creative Professional</p>
-  </section>
+  <!-- ORBIT BACKGROUND -->
+  <div class="c03-orbit"></div>
 
-  <!-- CONTENT WRAPPER -->
-  <div class="wrapper">
+  <!-- HEADER -->
+  <header class="c03-header">
+    <h1 contenteditable="true">Your Name</h1>
+    <p contenteditable="true">Creative Professional · Visual Thinker</p>
 
-    <!-- LEFT COLUMN -->
-    <div class="left">
+    <div class="c03-meta">
+      <span contenteditable="true">email@example.com</span>
+      <span contenteditable="true">+91 98765 43210</span>
+      <span contenteditable="true">City, Country</span>
+    </div>
+  </header>
 
-      <section class="block accent">
-        <h2>Experience</h2>
-        <p id="experience">
-          Describe your creative experience here. Focus on projects,
-          storytelling, and visual impact.
-        </p>
+  <!-- CONTENT FLOW -->
+  <main class="c03-content">
+
+    <!-- PROFILE -->
+    <section class="c03-section wide">
+      <h2>Profile</h2>
+      <p contenteditable="true">
+        Creative professional with a focus on concept-driven design,
+        visual clarity, and expressive yet intentional systems.
+      </p>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="c03-section">
+      <h2>Experience</h2>
+
+      <div class="repeat-section" data-repeat-section>
+
+        <div class="section-item c03-role" data-section-item>
+          <strong contenteditable="true">Role — Company</strong>
+          <span contenteditable="true">2022 – Present</span>
+
+          <div class="repeat-group" data-repeat>
+            <div class="repeat-item" data-item>
+              <p contenteditable="true">
+                Led creative initiatives across branding, systems, and storytelling.
+              </p>
+            </div>
+
+            <button class="add-btn" data-add="item">+</button>
+          </div>
+        </div>
+
+        <button class="add-btn section-btn" data-add="section">
+          + Add Role
+        </button>
+
+      </div>
+    </section>
+
+    <!-- FLOATING PAIR -->
+    <div class="c03-pair">
+
+      <!-- SKILLS -->
+      <section class="c03-section compact">
+        <h2>Skills</h2>
+
+        <div class="repeat-group" data-repeat>
+          <div class="repeat-item" data-item>
+            <p contenteditable="true">Creative Direction</p>
+          </div>
+
+          <button class="add-btn" data-add="item">+</button>
+        </div>
       </section>
 
-      <section class="block">
+      <!-- EDUCATION -->
+      <section class="c03-section compact">
         <h2>Education</h2>
-        <p id="education">
-          Add your education details here.
-        </p>
+
+        <div class="repeat-group" data-repeat>
+          <div class="repeat-item" data-item>
+            <p contenteditable="true">Degree — University (Year)</p>
+          </div>
+
+          <button class="add-btn" data-add="item">+</button>
+        </div>
       </section>
 
     </div>
 
-    <!-- RIGHT COLUMN -->
-    <aside class="right">
-
-      <section class="side-block">
-        <h3>Contact</h3>
-        <p id="email">email@example.com</p>
-      </section>
-
-      <section class="side-block">
-        <h3>Skills</h3>
-        <p id="skills">
-          Branding<br>
-          UI / UX<br>
-          Illustration<br>
-          Motion Design
-        </p>
-      </section>
-
-    </aside>
-
-  </div>
+  </main>
 
 </div>
 
 <style>
-  .creative-03 {
-    font-family: Inter, sans-serif;
-    background: #f9fafb;
-    max-width: 1000px;
-    margin: auto;
-  }
+/* =========================
+   CREATIVE 03 – BEIGE ORBIT
+========================= */
 
-  /* HERO */
-  .creative-03 .hero {
-    background: linear-gradient(135deg, #ec4899, #8b5cf6);
-    color: #ffffff;
-    padding: 64px 48px;
-  }
+.resume.creative-03 {
+  position: relative;
+  font-family: Inter, system-ui, sans-serif;
+  max-width: 1100px;
+  margin: auto;
+  padding: 88px 72px;
+  background: #faf7f2;
+  color: #1f2937;
+  overflow: hidden;
+}
 
-  .creative-03 .hero h1 {
-    font-size: 52px;
-    margin-bottom: 8px;
-  }
+/* ORBIT */
+.c03-orbit {
+  position: absolute;
+  top: -200px;
+  right: -160px;
+  width: 520px;
+  height: 520px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at center,
+    rgba(229, 216, 190, 0.6),
+    rgba(229, 216, 190, 0.15),
+    transparent 70%
+  );
+  pointer-events: none;
+}
 
-  .creative-03 .hero p {
-    font-size: 18px;
-    opacity: 0.95;
-  }
+/* HEADER */
+.c03-header {
+  position: relative;
+  z-index: 2;
+  margin-bottom: 72px;
+}
 
-  /* WRAPPER */
-  .creative-03 .wrapper {
-    display: grid;
-    grid-template-columns: 2fr 1fr;
-    gap: 32px;
-    padding: 48px;
-    margin-top: -40px;
-  }
+.c03-header h1 {
+  font-size: 58px;
+  margin: 0;
+}
 
-  /* LEFT */
-  .creative-03 .block {
-    background: #ffffff;
-    padding: 28px 32px;
-    border-radius: 18px;
-    box-shadow: 0 16px 40px rgba(0,0,0,0.08);
-    margin-bottom: 32px;
-  }
+.c03-header p {
+  font-size: 18px;
+  color: #6b7280;
+  margin: 6px 0 18px;
+}
 
-  .creative-03 .block.accent {
-    border-left: 6px solid #ec4899;
-  }
+.c03-meta span {
+  display: inline-block;
+  margin-right: 24px;
+  font-size: 14px;
+  color: #6b7280;
+}
 
-  .creative-03 .block h2 {
-    margin-bottom: 10px;
-    font-size: 16px;
-  }
+/* CONTENT */
+.c03-content {
+  position: relative;
+  z-index: 2;
+}
 
-  .creative-03 .block p {
-    font-size: 14.5px;
-    line-height: 1.7;
-    color: #374151;
-  }
+/* SECTIONS */
+.c03-section {
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 40px 44px;
+  margin-bottom: 48px;
+}
 
-  /* RIGHT */
-  .creative-03 .right {
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
-  }
+.c03-section.wide {
+  max-width: 720px;
+}
 
-  .creative-03 .side-block {
-    background: #111827;
-    color: #ffffff;
-    padding: 24px;
-    border-radius: 16px;
-  }
+.c03-section.compact {
+  flex: 1;
+}
 
-  .creative-03 .side-block h3 {
-    font-size: 13px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    margin-bottom: 8px;
-    color: #f472b6;
-  }
+/* PAIR */
+.c03-pair {
+  display: flex;
+  gap: 40px;
+}
 
-  .creative-03 .side-block p {
-    font-size: 14px;
-    line-height: 1.6;
-  }
+/* HEADINGS */
+h2 {
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+  color: #9a7b4f;
+}
+
+/* ROLE */
+.c03-role span {
+  display: block;
+  font-size: 13px;
+  color: #6b7280;
+  margin: 6px 0 10px;
+}
+
+/* BULLETS */
+.repeat-item p {
+  position: relative;
+  padding-left: 18px;
+  margin: 0;
+}
+
+.repeat-item p::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #9a7b4f;
+}
 </style>
